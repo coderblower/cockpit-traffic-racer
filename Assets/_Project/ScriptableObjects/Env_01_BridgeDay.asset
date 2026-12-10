@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2de53a2e0b215c8abf333a2d3880f16, type: 3}
+  m_Name: Env_01_BridgeDay
+  m_EditorClassIdentifier: Assembly-CSharp::CockpitRacer.Data.EnvironmentConfig
+  envId: bridge_day
+  displayName: SUSPENSION BRIDGE (DAY)
+  unlockCost: 0
+  skyColor: {r: 0.35, g: 0.63, b: 0.93, a: 1}
+  fogColor: {r: 0.64, g: 0.8, b: 0.96, a: 1}
+  fogStart: 115
+  fogEnd: 350
+  sunColor: {r: 1, g: 0.96, b: 0.88, a: 1}
+  sunIntensity: 1.4
+  sunEuler: {x: 36, y: -25, z: 0}
+  ambientColor: {r: 0.48, g: 0.54, b: 0.62, a: 1}
+  waterColor: {r: 0.1, g: 0.38, b: 0.62, a: 1}
+  bridgeTowerColor: {r: 0.8, g: 0.22, b: 0.17, a: 1}
+  roadColor: {r: 0.2, g: 0.21, b: 0.23, a: 1}
+  isNight: 0

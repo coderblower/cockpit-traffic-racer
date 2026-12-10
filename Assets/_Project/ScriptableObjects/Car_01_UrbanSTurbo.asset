@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c54e3c4569298fefb93f0fdb72eb949, type: 3}
+  m_Name: Car_01_UrbanSTurbo
+  m_EditorClassIdentifier: Assembly-CSharp::CockpitRacer.Data.CarConfig
+  carId: car_urban_s
+  displayName: URBAN S-TURBO
+  unlockCost: 0
+  bodyColor: {r: 0.14, g: 0.48, b: 0.88, a: 1}
+  accentColor: {r: 0.95, g: 0.78, b: 0.1, a: 1}
+  dashboardColor: {r: 0.14, g: 0.15, b: 0.17, a: 1}
+  sideMirrorColor: {r: 0.96, g: 0.79, b: 0.08, a: 1}
+  maxSpeedKmh: 165
+  gearUpshiftKmh:
+  - 0
+  - 48
+  - 82
+  - 118
+  - 146
+  accelByNormSpeed:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.72
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.85
+      value: 0.38
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0.14
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  baseAccel: 11.5
+  brakeDecel: 30
+  steerSpeed: 8.2
+  steerSmooth: 10
+  maxWheelAngle: 115
+  nitroMax: 100
+  nitroDrainPerSec: 24
+  nitroBoostMultiplier: 1.65
+  nitroTopSpeedMultiplier: 1.18
